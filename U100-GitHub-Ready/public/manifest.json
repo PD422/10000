@@ -1,0 +1,9 @@
+{
+  "short_name": "U100",
+  "name": "U100 Startup Investment Platform",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#6366f1",
+  "background_color": "#ffffff"
+}
